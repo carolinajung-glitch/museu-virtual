@@ -1,0 +1,18 @@
+.info {
+    text-align: center;
+    padding-left: 20vw;
+    padding-right: 20vw;
+}
+
+h1 {
+    color: #dfc29a;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.info p {
+    font-size: 24px;
+    text-align: justify;
+    text-indent: 2em;
+    font-family: 'GFS Didot', serif;
+}

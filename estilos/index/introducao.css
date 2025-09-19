@@ -1,0 +1,21 @@
+.conteudo {
+    align-items: center;
+    align-self: center;
+    text-align: center;
+}
+
+.conteudo h1 {
+    color: #dfc29a;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.conteudo p {
+    font-size: 24px;
+    
+    padding-left: 20vw;
+    padding-right: 20vw;
+    text-align: justify;
+    text-indent: 2em;
+    font-family: 'GFS Didot', serif;
+}

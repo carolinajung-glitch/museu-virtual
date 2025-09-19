@@ -1,0 +1,58 @@
+.pagina {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    margin-left: 30vw;
+    margin-right: 30vw;
+    background-color: rgb(50, 49, 49);
+    border-radius: 2%;
+}
+
+.pagina img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.descricao {
+    max-width: 600px;
+    padding-right: 50px;
+}
+
+.pagina h3 a {
+    color: #dfc29a;
+    font-weight: bold;
+    font-size: 24px;
+    text-decoration: underline;
+    margin: 0 0 10px 0;
+}
+
+.descricao p {
+    margin: 0;
+    text-align: justify;
+    color: #dfc29a;
+    font-family: 'GFS Didot', serif;
+    line-height: 1.5;
+}
+
+.conteudo-h1 {
+    text-align: center;
+    color: #dfc29a;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+#img2 {
+    width: 100%;
+    cursor: pointer;
+    margin-left: 1vw;
+}
+
+#img3 {
+    width: 30%;
+    margin-right: 7%;
+    height: auto;
+    padding-left: 5%;
+    cursor: pointer;
+}

@@ -1,0 +1,35 @@
+.banner {
+    opacity: 1;
+}
+
+.banner h1 {
+    position: absolute;
+    align-self: center;
+    padding-left: 25vw;
+    padding-right: 25vw;
+
+    text-align: center;
+
+    color: #dfc29a;
+    font-size: 80px;
+
+
+    opacity: 1;
+    z-index: 3;
+}
+
+#fundo-titulo {
+    position: absolute;
+    align-self: center;
+    width: 98.5vw;
+    height: 30vh;
+    background-color: black;
+    border-radius: 2%;
+    opacity: .8;
+}
+
+#banner-principal {
+    width: 98.5vw;
+    height: 85vh;
+    opacity: 0.6;
+}

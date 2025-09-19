@@ -1,0 +1,38 @@
+.conteudo h1 {
+    color: #dfc29a;
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-right: 20vw;
+    margin-top: 5vh;
+}
+
+.info img {
+    max-width: 20vw;
+    max-height: 40vh;
+    margin-left: 20vw;
+    border-radius: 50%;
+    
+}
+
+#citacao {
+    text-align: center;
+    text-indent: 2em;
+    font-family: 'GFS Didot', serif;
+    font-weight: bold;
+    font-size: 32px;
+    
+}
+
+.info p {
+    font-size: 24px;
+    text-align: justify;
+    text-indent: 2em;
+    font-family: 'GFS Didot', serif;
+}

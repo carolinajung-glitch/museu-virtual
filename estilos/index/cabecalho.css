@@ -1,0 +1,47 @@
+
+/* Estilo do cabeçalho */
+body {
+    background-color: #f5f2eb;
+}
+
+.headbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+    color: #dfc29a;
+    size: 10vw;
+}
+
+.logo a {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'UnifrakturCook', cursive;
+    color: #dfc29a;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 24px;
+    font-family: 'GFS Didot', serif;
+    color: #dfc29a;
+}
+
+.nav-links a:hover {
+    color: #daa760;
+}
+
+.search-bar input {
+    padding: 5px 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f5f2eb;
+}
